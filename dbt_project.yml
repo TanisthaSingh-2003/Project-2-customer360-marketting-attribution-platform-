@@ -1,0 +1,18 @@
+name: 'customer360_attribution'
+version: '1.0.0'
+config-version: 2
+
+profile: 'bigquery_da02'
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+models:
+  customer360_attribution:
+    intermediate:
+      +materialized: table
+      +schema: intermediate
+    marts:
+      +materialized: table
+      +schema: analytics_marts
